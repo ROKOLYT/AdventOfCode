@@ -12,7 +12,7 @@
 
 ## 🎁 About
 
-[Advent of Code](https://adventofcode.com/) is an annual coding challenge that runs from December 1st to December 25th. Each day reveals a new programming puzzle to solve, perfect for warming up your coding skills during the festive season!
+[Advent of Code](https://adventofcode.com/) is an annual coding challenge that runs from December 1st to December 12th. Each day reveals a new programming puzzle to solve, perfect for warming up your coding skills during the festive season!
 
 ## ⭐ 2025 Progress
 
@@ -30,6 +30,23 @@
 | 10  | ⭐  |
 | 11  | ⭐⭐ |
 | 12  | ⭐⭐ |
+
+## ⭐ 2026 Progress
+
+| Day | Stars |
+|:---:|:-----:|
+| 01  | ⭐⭐ |
+| 02  |  |
+| 03  |  |
+| 04  |  |
+| 05  |  |
+| 06  |  |
+| 07  |  |
+| 08  |  |
+| 09  |  |
+| 10  |  |
+| 11  |  |
+| 12  |  |
 
 ## 🦌 Getting Started
 
